@@ -5,6 +5,7 @@ node_modules/
 .local/
 *.docx
 *.pptx
+ПОДГОТОВКА_К_ЗАЩИТЕ.md
 ~$*
 __pycache__/
 *.pyc
