@@ -1,4 +1,3 @@
-// Принимает поля для создания задачи.
 import { createTask } from '../services/createTask.js';
 import { createSchema } from '../config/schemas.js';
 

@@ -1,4 +1,3 @@
-// Возвращает профиль и токен при успешном входе.
 import { loginUser } from '../services/loginUser.js';
 import { loginSchema } from '../config/schemas.js';
 

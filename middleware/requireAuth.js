@@ -1,4 +1,3 @@
-// Проверяет подпись и срок JWT, затем загружает текущую роль пользователя из БД.
 import jwt from 'jsonwebtoken';
 import { prisma } from '../config/prisma.js';
 import { publicUser } from '../config/fields.js';

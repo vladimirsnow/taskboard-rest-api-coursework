@@ -1,4 +1,3 @@
-// Возвращает ошибку для неизвестного адреса API.
 import { httpError } from '../services/httpError.js';
 
 export function notFound() {

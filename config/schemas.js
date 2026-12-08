@@ -1,4 +1,3 @@
-// Задаёт допустимые поля, типы и длину строк для запросов.
 import { z } from 'zod';
 
 const positiveId = z.number().int().min(1).max(2147483647);

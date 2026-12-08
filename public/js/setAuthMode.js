@@ -1,4 +1,3 @@
-// Переключает формы регистрации и входа и обновляет правила заполнения.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { notify } from "./notify.js";

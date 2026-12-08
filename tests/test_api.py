@@ -1,6 +1,3 @@
-# Проверяет REST API по HTTP на отдельной тестовой базе с подготовленными проектами.
-"""Запуск: python3 -m unittest discover -s tests -v. Настройки — API_URL, ADMIN_EMAIL и ADMIN_PASSWORD."""
-
 import json
 import os
 import secrets
@@ -92,7 +89,6 @@ class TaskApiTests(unittest.TestCase):
         return task, path
 
     def remove_if_present(self, path):
-        # Сценарий удаления может уже убрать собственную запись.
         status, _ = request("DELETE", path, token=self.token)
         self.assertIn(status, (200, 404), f"Очистка {path}")
 

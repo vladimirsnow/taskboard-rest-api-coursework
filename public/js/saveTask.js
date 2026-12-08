@@ -1,4 +1,3 @@
-// Сохраняет задачу через POST или PATCH и отображает ответ сервера на доске.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { request } from "./request.js";

@@ -1,4 +1,3 @@
-// Отправляет справочник пользователей администратору.
 import { listUsers } from '../services/listUsers.js';
 
 export async function getUsers(req, res) {

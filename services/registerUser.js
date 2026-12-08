@@ -1,4 +1,3 @@
-// Хеширует пароль Argon2id и создаёт пользователя с обычной ролью.
 import { hash, Algorithm } from '@node-rs/argon2';
 import { prisma } from '../config/prisma.js';
 import { publicUser } from '../config/fields.js';

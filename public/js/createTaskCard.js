@@ -1,4 +1,3 @@
-// Создаёт кнопку карточки с проектом, названием задачи и исполнителем.
 
 export function createTaskCard(task) {
   const button = document.createElement("button");

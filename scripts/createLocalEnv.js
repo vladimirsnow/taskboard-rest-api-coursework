@@ -1,4 +1,3 @@
-// Записывает случайные локальные пароли и ключ JWT при первом запуске.
 import { randomBytes } from 'node:crypto';
 import { writeFileSync } from 'node:fs';
 

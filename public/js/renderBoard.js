@@ -1,4 +1,3 @@
-// Выводит задачи по колонкам с учётом поиска, проекта и выбранного статуса.
 import { state, statuses } from "./state.js";
 import { byId } from "./byId.js";
 import { createTaskCard } from "./createTaskCard.js";

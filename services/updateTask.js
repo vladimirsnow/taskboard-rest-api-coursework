@@ -1,4 +1,3 @@
-// Изменяет доступную задачу с проверкой владельца внутри операции записи.
 import { prisma } from '../config/prisma.js';
 import { taskScope } from './taskScope.js';
 import { taskRelations } from '../config/fields.js';

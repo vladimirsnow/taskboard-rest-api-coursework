@@ -1,4 +1,3 @@
-// Готовит справочник, администратора и демонстрационную доску при первом создании аккаунта.
 import { hash, Algorithm } from '@node-rs/argon2';
 import { prisma } from '../config/prisma.js';
 

@@ -1,4 +1,3 @@
-// Сверяет пароль и выдаёт подписанный JWT на один час.
 import { verify } from '@node-rs/argon2';
 import jwt from 'jsonwebtoken';
 import { prisma } from '../config/prisma.js';

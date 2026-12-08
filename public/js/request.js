@@ -1,4 +1,3 @@
-// Отправляет JSON-запрос к REST API и обрабатывает ошибки, включая истечение сессии.
 import { state } from "./state.js";
 import { logout } from "./logout.js";
 import { notify } from "./notify.js";

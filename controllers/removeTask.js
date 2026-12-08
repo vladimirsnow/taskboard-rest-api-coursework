@@ -1,4 +1,3 @@
-// Удаляет задачу и возвращает подтверждение.
 import { deleteTask } from '../services/deleteTask.js';
 import { idSchema } from '../config/schemas.js';
 

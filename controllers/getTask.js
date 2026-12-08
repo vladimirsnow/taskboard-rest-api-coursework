@@ -1,4 +1,3 @@
-// Возвращает задачу по числовому идентификатору.
 import { readTask } from '../services/readTask.js';
 import { idSchema } from '../config/schemas.js';
 

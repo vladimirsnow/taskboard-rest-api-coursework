@@ -1,4 +1,3 @@
-// Связывает HTTP-методы с контроллерами и проверками доступа.
 import express from 'express';
 import { register } from '../controllers/register.js';
 import { login } from '../controllers/login.js';

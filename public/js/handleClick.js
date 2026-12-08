@@ -1,4 +1,3 @@
-// Передаёт нажатие кнопки соответствующему действию интерфейса.
 import { byId } from "./byId.js";
 import { setAuthMode } from "./setAuthMode.js";
 import { showView } from "./showView.js";

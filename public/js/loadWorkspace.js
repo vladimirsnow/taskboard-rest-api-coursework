@@ -1,4 +1,3 @@
-// Получает проекты и задачи и обновляет варианты выбора проекта.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { request } from "./request.js";

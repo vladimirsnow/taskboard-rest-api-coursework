@@ -1,4 +1,3 @@
-// Запускает Express, раздаёт сайт и подключает JSON API с общей обработкой ошибок.
 import express from 'express';
 import { fileURLToPath } from 'node:url';
 import { api } from './routes/api.js';

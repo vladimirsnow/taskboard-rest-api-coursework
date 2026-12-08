@@ -1,4 +1,3 @@
-// Завершает сеанс вкладки, очищает личные данные и возвращает форму входа.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { setAuthMode } from "./setAuthMode.js";

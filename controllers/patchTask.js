@@ -1,4 +1,3 @@
-// Проверяет идентификатор и переданные изменения.
 import { updateTask } from '../services/updateTask.js';
 import { idSchema, updateSchema } from '../config/schemas.js';
 

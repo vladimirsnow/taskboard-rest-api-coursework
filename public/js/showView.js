@@ -1,4 +1,3 @@
-// Выбирает рабочий раздел и запрашивает административные данные при открытии.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { notify } from "./notify.js";

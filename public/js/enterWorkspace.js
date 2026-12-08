@@ -1,4 +1,3 @@
-// Загружает данные после входа и открывает доску текущего пользователя.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { loadWorkspace } from "./loadWorkspace.js";

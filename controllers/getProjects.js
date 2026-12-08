@@ -1,4 +1,3 @@
-// Отправляет справочник проектов.
 import { listProjects } from '../services/listProjects.js';
 
 export async function getProjects(req, res) {

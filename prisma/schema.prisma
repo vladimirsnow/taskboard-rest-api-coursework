@@ -1,4 +1,3 @@
-// Модель пользователей, проектов и задач для PostgreSQL.
 generator client {
   provider = "prisma-client-js"
 }

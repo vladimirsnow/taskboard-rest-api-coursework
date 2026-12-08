@@ -1,4 +1,3 @@
-// Переводит ошибки в единый JSON-формат и скрывает внутренние детали.
 import { ZodError } from 'zod';
 
 export function handleError(error, req, res, next) {

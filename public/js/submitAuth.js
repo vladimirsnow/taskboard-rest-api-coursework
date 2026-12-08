@@ -1,4 +1,3 @@
-// Регистрирует пользователя либо получает JWT и открывает рабочее пространство.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { request } from "./request.js";

@@ -1,4 +1,3 @@
-// Подготавливает личный кластер PostgreSQL, применяет миграции и запускает сайт.
 import { existsSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';

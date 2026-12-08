@@ -1,4 +1,3 @@
-// Удаляет подтверждённую задачу и убирает её карточку с доски.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { request } from "./request.js";

@@ -1,4 +1,3 @@
-// Назначает вошедшего пользователя исполнителем новой задачи.
 import { prisma } from '../config/prisma.js';
 import { taskRelations } from '../config/fields.js';
 

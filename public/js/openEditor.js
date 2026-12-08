@@ -1,4 +1,3 @@
-// Открывает новую задачу или запрашивает карточку по идентификатору.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { request } from "./request.js";

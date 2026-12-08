@@ -1,4 +1,3 @@
-// Подключает обработчики страницы и при наличии сеанса восстанавливает доску.
 import { state } from "./state.js";
 import { byId } from "./byId.js";
 import { handleClick } from "./handleClick.js";

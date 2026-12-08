@@ -1,4 +1,3 @@
-// Удаляет доступную задачу с проверкой владельца.
 import { prisma } from '../config/prisma.js';
 import { taskScope } from './taskScope.js';
 
